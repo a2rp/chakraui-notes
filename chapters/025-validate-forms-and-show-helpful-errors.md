@@ -77,7 +77,7 @@ A beginner-friendly pattern is to validate when the form is submitted:
 
 ```tsx
 import { useState } from "react";
-import { Button, Field, Input, Stack } from "@chakra-ui/react";
+import { Button, Field, Input, Stack, Text } from "@chakra-ui/react";
 
 type Values = { name: string; email: string };
 type Errors = Partial<Record<keyof Values, string>>;
@@ -210,3 +210,4 @@ Create fields for learner name and course title. Require both, preserve values, 
 - Choose a deliberate timing strategy for validation feedback.
 - Preserve entered values when a form has errors.
 - The server must enforce important rules independently of the browser.
+
